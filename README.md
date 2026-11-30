@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**BKing28/BKing28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey! I'm Brayden
 
-Here are some ideas to get you started:
+Computer Science @ Georgia Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in distributed systems, systems engineering, and AI infrastructure.
+
+### Experience
+- Incoming Intern @ Palantir
+- Base Power — Software Engineering Intern
+- National Bank of Canada — Software Engineering Intern
+- Georgia Tech — Teaching Assistant, Systems and Networks (CS 2200)
+
+### Currently working on
+- Learning more about distributed systems and AI infrastructure
